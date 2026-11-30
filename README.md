@@ -1,21 +1,33 @@
+
 # Power BI Sales Performance and Business Intelligence Analysis
 
 ## Project Overview
 
-This was an academic group project completed as part of the **Idealnovate Africa — Data Analysis C9 programme, Group H**.
+This project involved analysing a financial sales dataset using Microsoft Power BI to understand business performance, profitability, product trends, geographical sales and discount patterns.
 
-The project involved analysing a financial sales dataset using Microsoft Power BI to understand business performance, profitability, product trends, geographical sales and discount patterns.
+It was completed as an academic group project as part of the **Idealnovate Africa – Data Analysis C9 Programme, Group H**.
+
+The objective was to transform raw sales data into meaningful business insights and recommendations that could support better business decisions.
+
+## Project Objectives
+
+- Evaluate overall sales and profitability.
+- Identify products generating the highest and lowest profits.
+- Analyse sales performance across geographical regions.
+- Examine monthly sales and profit trends.
+- Investigate the relationship between discounts and profitability.
+- Develop recommendations to improve business performance.
 
 ## My Role and Contributions
 
-I participated in the complete data analytics workflow as a member of Group H, including:
+As a member of Group H, I participated in the data analytics workflow, including:
 
-- Importing the dataset into Power BI.
+- Importing the financial dataset into Power BI.
 - Cleaning and preparing data using Power Query.
 - Transforming data and checking data quality.
-- Data modelling.
-- Analysing sales and profitability.
-- Developing visual reports and dashboards.
+- Supporting data modelling.
+- Analysing sales, costs and profitability.
+- Developing interactive visual reports and dashboards.
 - Interpreting findings and contributing to business recommendations.
 
 ## Tools and Skills Used
@@ -28,10 +40,11 @@ I participated in the complete data analytics workflow as a member of Group H, i
 - Data Visualisation
 - Business Intelligence
 - Report Development
+- Business Insight Communication
 
 ## Key Business Findings
 
-The analysis produced the following results:
+The analysis produced the following financial results:
 
 | Business Metric | Result |
 |---|---:|
@@ -42,48 +55,61 @@ The analysis produced the following results:
 | Total Discounts | $9.21 million |
 
 ### Product Performance
-- Paseo recorded the highest profit at approximately $4.8 million.
-- Carretera recorded the lowest profit at approximately $1.8 million.
+
+- Paseo recorded the highest profit at approximately $4 million.
+- Carretera recorded the lowest profit at approximately $1 million.
 
 ### Geographical Performance
+
 - The United States and Canada recorded the highest sales, at approximately $25 million each.
-- Mexico recorded the lowest sales, at approximately $21 million.
+- Mexico recorded the lowest sales, at approximately $2 million.
 
 ### Monthly Performance
-- October recorded the highest visible sales and profit.
+
+- October recorded the highest sales and profit.
 - Sales and profit declined noticeably in November.
 
 ### Discount Analysis
-Medium and high discount bands accounted for a substantial share of sales. The analysis highlighted the importance of evaluating discounts against profitability.
+
+Median and high discount bands accounted for a substantial share of sales. The analysis highlighted the importance of evaluating discount strategies and their effect on business profitability.
 
 ## Business Recommendations
 
 1. Improve cost management to strengthen profitability.
 2. Review the performance of lower-profit products.
 3. Explore opportunities to increase sales in lower-performing markets.
-4. Evaluate discount strategies using both sales and profit.
+4. Evaluate discount strategies using both sales and profit measures.
 5. Use monthly sales trends to improve forecasting and planning.
 
-## Project Screenshots
+## Power BI Dashboard Screenshots
 
-### Dashboard Screenshot 1
+### Dashboard 1 – Sales Performance
 
-![Power BI Dashboard Screenshot 1](power%20bi%20screenshots%201.png)
+![Power BI Sales Performance Dashboard](power%20bi%20screenshots%201.png)
 
-### Dashboard Screenshot 2
+### Dashboard 2 – Geographical and Trend Analysis
 
-![Power BI Dashboard Screenshot 2](power%20bi%20screenshots%202.png)
+![Power BI Geographical and Trend Dashboard](power%20bi%20screenshots%202.png)
 
 ## Project Report
 
-[View the Power BI Project Report (PDF)](POWER%20BI%20project%20report.pdf)
+[View or download the complete Power BI Project Report (PDF)](POWER%20BI%20project%20report.pdf)
 
 ## Academic Project Information
 
-**Institution:** Idealnovate Africa  
-**Programme:** Data Analysis C9  
-**Group:** H  
-**Project:** Sales Performance and Business Intelligence Analysis  
-**Tool:** Microsoft Power BI
+- **Institution:** Idealnovate Africa
+- **Programme:** Data Analysis C9
+- **Group:** H
+- **Project:** Sales Performance and Business Intelligence Analysis
+- **Project Role:** Member of the project team
 
-This project provided practical experience in the end-to-end data analytics process and strengthened my ability to interpret data and communicate business insights.
+This project provided practical experience in the end-to-end data analytics process and strengthened my ability to interpret sales data and communicate business insights using Microsoft Power BI.
+
+## Skills Demonstrated
+
+Power BI | Power Query | Data Cleaning | Data Transformation | Data Modelling | Business Intelligence | Data Visualisation | Financial Analysis | Business Recommendations
+
+---
+
+**Author:** Oladapo Akiode  
+**GitHub:** [dasecuretrading-code](https://github.com/dasecuretrading-code)
