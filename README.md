@@ -56,13 +56,14 @@ The analysis produced the following financial results:
 
 ### Product Performance
 
-- Paseo recorded the highest profit at approximately $4 million.
-- Carretera recorded the lowest profit at approximately $1 million.
+- Paseo recorded the highest profit at approximately $4.8 million.
+- Carretera recorded the lowest profit at approximately $1.8 million.
 
 ### Geographical Performance
 
-- The United States and Canada recorded the highest sales, at approximately $25 million each.
-- Mexico recorded the lowest sales, at approximately $2 million.
+- The United States and Canada recorded approximately $25 million in sales each.
+- France and Germany recorded approximately $24 million each.
+- Mexico recorded approximately $21 million.
 
 ### Monthly Performance
 
@@ -71,7 +72,16 @@ The analysis produced the following financial results:
 
 ### Discount Analysis
 
-Median and high discount bands accounted for a substantial share of sales. The analysis highlighted the importance of evaluating discount strategies and their effect on business profitability.
+Sales distribution across discount bands:
+
+| Discount Band | Sales | Share |
+|---|---:|---:|
+| None | $7.94 million | 6.69% |
+| Low | $34.63 million | 29.17% |
+| Medium | $38.78 million | 32.66% |
+| High | $37.37 million | 31.48% |
+
+Discounted sales represent a substantial share of revenue. Management should evaluate whether promotional discounts generate sufficient additional sales and profit.
 
 ## Business Recommendations
 
